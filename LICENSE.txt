@@ -1,0 +1,148 @@
+MonsterCode Reader Noncommercial License 1.0
+
+Licensor: Boris Nikiforov
+Commercial licensing: boris@avocadex.com
+
+1. Covered materials
+
+This license applies to the MonsterCode Reader source code, executable files,
+and documentation supplied by the Licensor in a release bearing this license,
+and to the 30 MonsterCode model weight files identified in that release's
+models/SHA256SUMS manifest. Third-party components are governed by the terms
+in their respective notices.
+
+2. License grant
+
+The Licensor grants you a worldwide, non-exclusive license, free of charge,
+for the full term of the applicable exclusive rights. You may download, copy,
+store, and run the covered materials locally to read existing MonsterCode
+symbols and recover their contents for noncommercial purposes. For the same
+purposes, you may make backups and locally rebuild or adapt the reader,
+including to keep it compatible with future systems.
+
+Use of the covered materials to develop or operate a code generator, encode
+new MonsterCode symbols, or train another model requires the Licensor's
+separate written permission.
+
+3. Noncommercial use and commercial licensing
+
+Noncommercial use means use whose primary purpose is neither commercial
+advantage nor payment for the use. This includes personal, educational,
+research, and archival use that meets this condition.
+Use in a business production workflow, integration into a commercial product
+or service, and paid services involving the reader or the weights require
+a separate written commercial license, including when the reader itself is
+offered free of charge. Commercial licensing requests may be sent to the
+address above. The terms of a separately agreed commercial license govern
+any use authorized under that agreement.
+
+4. Sharing and mirrors
+
+You may share or publicly mirror an unmodified, complete release archive
+provided by the Licensor, free of charge, with its license, attribution,
+third-party notices, and included checksums intact. Separate redistribution
+of the weights, distribution of modified packages or builds, and offering the
+reader or weights as part of another product or hosted service require the
+Licensor's separate written permission.
+
+5. Continued access and recovered data
+
+The permissions for a copy lawfully obtained under this license continue on
+the same terms if the release is withdrawn from download or the project is
+discontinued. This license grants the Licensor no rights in your input or
+recovered data. Third-party rights in that data and rights available to you
+under mandatory law remain in effect.
+
+6. Termination
+
+Your permissions under this license terminate if you materially breach its
+terms. The permissions of other recipients who obtained their copies lawfully
+and comply with these terms continue.
+
+7. Warranty and liability
+
+To the extent permitted by applicable law, the covered materials are provided
+as is, without express or implied warranties. The Licensor is not liable for
+damages arising from their use to the extent that such liability may lawfully
+be excluded. Mandatory rights and remedies remain available.
+
+8. Language
+
+The English text governs in the event of a discrepancy with the Russian
+translation below, to the extent permitted by applicable law.
+
+
+Некоммерческая лицензия MonsterCode Reader 1.0
+
+Лицензиар: Boris Nikiforov
+Коммерческое лицензирование: boris@avocadex.com
+
+1. Материалы, на которые распространяется лицензия
+
+Лицензия распространяется на исходный код, исполняемые файлы и документацию
+MonsterCode Reader, предоставленные лицензиаром в выпуске с этой лицензией,
+а также на 30 файлов весов моделей MonsterCode, указанных в манифесте
+models/SHA256SUMS этого выпуска. Для сторонних компонентов действуют условия
+их собственных лицензий, приведённые в соответствующих уведомлениях.
+
+2. Предоставляемые права
+
+Лицензиар безвозмездно предоставляет вам неисключительную лицензию на
+территории всего мира на весь срок действия применимых исключительных прав.
+Вы можете скачивать, копировать, хранить и локально запускать материалы
+для чтения уже созданных кодов MonsterCode и восстановления их содержимого
+в некоммерческих целях. Для тех же целей вы можете делать резервные копии,
+локально пересобирать и адаптировать читалку, в том числе для сохранения
+совместимости с будущими системами.
+
+Использовать материалы комплекта для разработки или запуска генератора,
+создания новых кодов MonsterCode или обучения другой модели можно только
+с отдельного письменного разрешения лицензиара.
+
+3. Некоммерческое использование и коммерческая лицензия
+
+Некоммерческим считается использование, основная цель которого не состоит
+в извлечении коммерческой выгоды или получении платы за такое использование.
+К нему относится личное, учебное, исследовательское и архивное использование,
+если оно отвечает этому условию. Применение в рабочем процессе
+коммерческой деятельности, встраивание в коммерческий продукт или сервис
+и оказание платных услуг с использованием читалки или весов требуют отдельной
+письменной коммерческой лицензии, в том числе если сама читалка предоставляется
+бесплатно. Запрос можно направить по адресу выше. К использованию по отдельно
+согласованной коммерческой лицензии применяются условия такого соглашения.
+
+4. Распространение и зеркала
+
+Вы можете бесплатно передавать и размещать на публичных зеркалах полный
+неизменённый архив выпуска, предоставленный лицензиаром, с сохранением
+лицензии, сведений об авторстве, уведомлений о сторонних компонентах и
+включённых контрольных сумм. Для распространения весов отдельно от архива,
+распространения изменённых архивов или сборок и предоставления читалки или
+весов в составе другого продукта либо доступного через сеть сервиса требуется
+отдельное письменное разрешение лицензиара.
+
+5. Долгосрочный доступ и восстановленные данные
+
+Права на правомерно полученную по этой лицензии копию сохраняются на тех же
+условиях, если выпуск снят со скачивания или проект прекращён. Лицензия не
+предоставляет лицензиару прав на ваши входные или восстановленные данные.
+Права третьих лиц на эти данные и предоставленные вам императивными нормами
+закона права сохраняются.
+
+6. Прекращение действия
+
+При существенном нарушении условий лицензии предоставленные вам права
+прекращаются. Права других получателей, которые правомерно получили свои
+копии и соблюдают условия лицензии, сохраняются.
+
+7. Гарантии и ответственность
+
+В пределах, допускаемых применимым законом, материалы предоставляются как
+есть, без явных или подразумеваемых гарантий. Лицензиар не несёт ответственности
+за ущерб от использования материалов в той мере, в какой закон допускает такое
+ограничение. Обязательные по закону права и средства защиты сохраняются.
+
+8. Язык
+
+В случае расхождения английского текста и русского перевода преимущественную
+силу имеет английский текст в пределах, допускаемых применимым законом.
